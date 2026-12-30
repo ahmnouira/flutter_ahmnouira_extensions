@@ -1,8 +1,8 @@
-name: ahmnouira_pub
-description: "Flutter template for my packages"
+name: ahmnouira_extensions
+description: Useful Dart extensions for strings, lists, sets, and maps.
 version: 0.0.1
-repository: https://github.com/ahmnouira/flutter_ahmnouira_pub
-homepage: https://github.com/ahmnouira/flutter_ahmnouira_pub
+repository: https://github.com/ahmnouira/flutter_ahmnouira_extensions
+homepage: https://github.com/ahmnouira/flutter_ahmnouira_extensions
 
 environment:
   sdk: ^3.13.7
